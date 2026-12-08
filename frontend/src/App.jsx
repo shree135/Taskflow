@@ -42,7 +42,7 @@ function App() {
           taskName:taskName.toUpperCase(),
           priority: priority,
           completed: false,
-          createdDate: new Date().toLocaleDateString("en-CA")
+          createdDate: date || new Date().toLocaleDateString("en-CA")
         }
       const response=await fetch(API_URL,{
         method:"POST",
