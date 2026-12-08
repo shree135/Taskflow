@@ -19,7 +19,7 @@ function App() {
 
   async function fetchTasks(){
     try{
-      const data=await fetch("API_URL")
+      const data=await fetch(API_URL)
       if(!data.ok){
         throw new Error("Failed to fetch tasks")
       }
@@ -44,7 +44,7 @@ function App() {
           completed: false,
           createdDate: new Date().toLocaleDateString("en-CA")
         }
-      const response=await fetch("API_URL",{
+      const response=await fetch(API_URL,{
         method:"POST",
         headers: {
           "Content-type": "application/json"
