@@ -27,7 +27,7 @@ export async function updateTask(req,res){
         const updatedData=await Taskflow.findByIdAndUpdate(
             req.params.id,
             req.body,
-            {returnDocument:true,runValidators:true}
+            {returnDocument:"after",runValidators:true}
         )
         if(!updatedData){
             return res.status(404).json({message:"Task not founf"})
